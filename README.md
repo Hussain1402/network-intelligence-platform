@@ -430,3 +430,15 @@ The project has automated C/C++ and Python test coverage, along with a real-buil
 ## 15. Author
 
 Developed as an engineering project exploring the integration of systems programming, network intelligence, artificial intelligence, and DevSecOps automation.
+
+## Project Demonstration
+
+The demonstration showcases all three problem statements
+through the unified Network Intelligence Platform dashboard.
+
+- PS1 - Function Execution Logging and Failure Analysis
+- PS2 - Network Performance Analytics and Anomaly Detection
+- PS3 - Autonomous DevSecOps and Controlled Remediation
+
+[View Project Demonstration](demo/Hussain_Tayyebi_Network_Intelligence_Platform_Demo_Compressed.mp4)
+
