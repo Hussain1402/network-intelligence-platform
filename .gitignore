@@ -40,3 +40,5 @@ src/*.backup
 
 # Generated audit archive
 network-intelligence-platform-audit.zip
+
+/demo/Hussain_Tayyebi_Network_Intelligence_Platform_Demo.mp4
