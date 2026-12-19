@@ -51,6 +51,14 @@ enable_project_warnings(functionlog_c_demo)
 add_executable(functionlog_cpp_demo examples/functionlog_cpp_demo.cpp)
 target_link_libraries(functionlog_cpp_demo PRIVATE functionlog)
 enable_project_warnings(functionlog_cpp_demo)
+# Independent C++ inventory application integration test.
+add_executable(inventory_management_demo examples/inventory_management_demo.cpp)
+target_link_libraries(inventory_management_demo PRIVATE functionlog)
+enable_project_warnings(inventory_management_demo)
+# Independent PS1 integration validation application.
+add_executable(order_processing_demo examples/order_processing_demo.c)
+target_link_libraries(order_processing_demo PRIVATE functionlog)
+enable_project_warnings(order_processing_demo)
 
 add_executable(network_anomaly_demo src/network_anomaly_demo.c)
 target_link_libraries(network_anomaly_demo PRIVATE network_anomaly)
